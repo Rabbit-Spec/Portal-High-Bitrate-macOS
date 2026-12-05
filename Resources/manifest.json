@@ -1,0 +1,19 @@
+{
+  "id": "com.rabbit.portal-high-bitrate",
+  "name": "PS Portal 串流画质增强",
+  "version": "0.1.11",
+  "installedCommitSHA": "4430daa",
+  "installedCommitDate": "2026-10-21",
+  "installedCommitMsg": "docs: add October 21 Raspberry Pi and mobile update",
+  "author": "atameric",
+  "license": "GPL-3.0",
+  "repo": "https://github.com/atameric/ps5-portal-high-bitrate",
+  "description": "在局域网握手阶段改写 PlayStation Portal 的 LaunchSpec 目标码率参数，支持 65 Mbps、100 Mbps、200 Mbps 档位，无需越狱或硬件改动。",
+  "entry": "portal_engine",
+  "defaultConfig": {
+    "targetBitrate": "100M",
+    "interface": "en0",
+    "ps5IP": "",
+    "portalIP": ""
+  }
+}
