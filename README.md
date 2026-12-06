@@ -63,6 +63,6 @@ cd Portal-High-Bitrate-macOS
 
 - **作者**：[Rabbit-Spec](https://github.com/Rabbit-Spec)
 - **Bilibili 频道**：[汤圆_Lyric](https://space.bilibili.com/7135720)
-- **关联项目**：[macOS-SysPulse](https://github.com/Rabbit-Spec/macOS-SysPulse) · [Portal-High-Bitrate-Docker](https://github.com/Rabbit-Spec/Portal-High-Bitrate-Docker)
+- **关联项目**：[SysPulse-macOS](https://github.com/Rabbit-Spec/SysPulse-macOS) · [Portal-High-Bitrate-Docker](https://github.com/Rabbit-Spec/Portal-High-Bitrate-Docker)
 - **开源协议**：本项目基于 [MIT License](LICENSE) 开源。
 - **协议参考**：[atameric/ps5-portal-high-bitrate](https://github.com/atameric/ps5-portal-high-bitrate)
